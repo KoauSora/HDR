@@ -1,0 +1,14 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+
+ckpts/
+**/ckpts/
+
+data/
+**/data/
+
+results/
+results*/
+**/results/
+**/results*/
